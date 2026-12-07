@@ -60,7 +60,7 @@ export function ExperienceSection() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionSvgHeader
           code="02 // Site Operations Log"
-          title={`Field Experience: ${FIELD_EXPERIENCE.company}`}
+          title={`Field Experience`}
           subtitle="Hands-on mine planning, drill-and-blast shift inspections, grade control sampling, and production reconciliation."
           icon={LuBriefcase}
           accent="cyan"
@@ -69,7 +69,7 @@ export function ExperienceSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Role & Staggered Summary */}
           <div className="lg:col-span-5 space-y-5">
-            <div className="exp-card-anim flex flex-wrap items-center gap-3 text-xs font-mono">
+            <div className="hidden exp-card-anim //flex //flex-wrap items-center gap-3 text-xs font-mono">
               <span className="inline-flex items-center gap-1.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-amber-300">
                 <LuGauge className="h-3.5 w-3.5" />
                 {FIELD_EXPERIENCE.role}
@@ -128,15 +128,15 @@ export function ExperienceSection() {
               {FIELD_EXPERIENCE.shiftPillars.map((pillar) => (
                 <motion.div
                   key={pillar.code}
-                  whileHover={{ x: 6 }}
+                  //whileHover={{ x: 6 }}
                   transition={{ type: "spring", stiffness: 320, damping: 24 }}
-                  className="exp-card-anim relative rounded-3xl border border-white/10 bg-[#0d1218]/92 p-5 hover:border-cyan-400/45 transition-colors"
+                  className="exp-card-anim relative rounded-3xl border border-white/10 bg-[#0d1218]/92 p-5 //hover:border-cyan-400/45 transition-colors"
                 >
                   <span className="absolute -left-[31px] sm:-left-[39px] top-6 flex h-4 w-4 items-center justify-center rounded-full border-2 border-amber-400 bg-[#080b0f]">
                     <span className="h-1.5 w-1.5 rounded-full bg-cyan-300" />
                   </span>
 
-                  <div className="flex items-center justify-between gap-2 mb-1.5">
+                  <div className="hidden //flex items-center justify-between gap-2 mb-1.5">
                     <span className="font-mono text-xs text-cyan-300 tracking-widest">
                       {pillar.code}
                     </span>
