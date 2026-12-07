@@ -12,6 +12,7 @@ import {
 import { HERO_PROFILE } from "@/data/portfolioData";
 import { ExcavatorScene } from "./ExcavatorScene";
 import type { SectionId } from "./Navbar";
+import { SectionSvgHeader } from "./SectionSvgHeader";
 
 interface HeroSpotlightProps {
   introFinished: boolean;
@@ -153,12 +154,10 @@ export function HeroSpotlight({
 
           {/* SVG Stroke-Draw Name: H A F I Z */}
           <div className="space-y-1.5">
-j           <SectionSvgHeader
-              code="02 // Site Operations Log"
+           <SectionSvgHeader
               title={HERO_PROFILE.name}
-              subtitle="Hands-on mine planning, drill-and-blast shift inspections, grade control sampling, and production reconciliation."
-              icon={LuBriefcase}
-              accent="cyan"
+	      code=""
+	      icon={null}
             />
 
             {/* Staggered Role Title */}
