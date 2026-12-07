@@ -43,7 +43,7 @@ export function Navbar({
   return (
     <>
       {/* Minimal Top Corner Brand & Section Telemetry */}
-      {/* <div className="pointer-events-none fixed top-4 left-4 right-4 z-30 flex items-center justify-between">
+      <div className="pointer-events-none fixed top-4 left-4 right-4 z-30 flex items-center justify-between">
         <button
           type="button"
           onClick={() => onSelectSection("spotlight")}
@@ -55,18 +55,18 @@ export function Navbar({
           <span className="font-display text-xs font-bold tracking-widest text-white">
             HAFIZ
           </span>
-          <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300/90">
+	  {/* <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300/90">
             // MINING ENG.
-          </span>
+          </span> */}
         </button>
 
-        <div className="pointer-events-auto inline-flex items-center gap-2 rounded-2xl border border-white/10 bg-[#080b0f]/75 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-300 backdrop-blur-xl">
+	{/* <div className="pointer-events-auto inline-flex items-center gap-2 rounded-2xl border border-white/10 bg-[#080b0f]/75 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-300 backdrop-blur-xl">
           <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-pulse" />
           <span>
             SEC {activeMeta.code} // {activeMeta.label}
           </span>
-        </div>
-      </div> */}
+        </div> */}
+      </div>
 
       {/* Bottom Floating Dock Navbar */}
       <nav
