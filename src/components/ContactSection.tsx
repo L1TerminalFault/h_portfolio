@@ -11,6 +11,7 @@ import {
   LuMail,
   LuMapPin,
   LuSend,
+  LuPhone,
 } from "react-icons/lu";
 import { CONTACT_INFO } from "@/data/portfolioData";
 import { SectionSvgHeader } from "./SectionSvgHeader";
@@ -81,13 +82,13 @@ export function ContactSection() {
         />
 
         <div className="rounded-3xl border border-white/12 bg-gradient-to-br from-[#0e141c]/95 via-[#0b1016]/95 to-[#080b0f]/95 p-6 sm:p-8 lg:p-10 shadow-[0_24px_80px_rgba(0,0,0,0.6)] relative overflow-hidden">
-          <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-amber-500/12 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
+          <div className="hidden pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-amber-500/12 blur-3xl" />
+          <div className="hidden pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
 
-          <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="relative //grid //grid-cols-1 //lg:grid-cols-12 gap-8 items-start">
             {/* Left Call-to-Action & Direct Details */}
             <div className="lg:col-span-6 space-y-5">
-              <p className="text-base sm:text-lg leading-relaxed text-slate-200">
+	    {/* <p className="text-base sm:text-lg leading-relaxed text-slate-200">
                 {messageWords.map((word, idx) => (
                   <span
                     key={`${word}-${idx}`}
@@ -96,11 +97,11 @@ export function ContactSection() {
                     {word}
                   </span>
                 ))}
-              </p>
+              </p> */}
 
               <div className="space-y-3 pt-1">
                 <motion.div
-                  whileHover={{ x: 4 }}
+                  //whileHover={{ x: 4 }}
                   className="contact-stagger-anim flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/35 px-4 py-3"
                 >
                   <div className="flex items-center gap-3 min-w-0">
@@ -136,25 +137,25 @@ export function ContactSection() {
                 </motion.div>
 
                 <motion.div
-                  whileHover={{ x: 4 }}
+                  // whileHover={{ x: 4 }}
                   className="contact-stagger-anim flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/35 px-4 py-3"
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-300">
-                      <LuLinkedin className="h-4 w-4" />
+                      <LuPhone className="h-4 w-4" />
                     </span>
                     <div className="min-w-0">
                       <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                        LinkedIn
+                        Phone
                       </span>
                       <span className="block truncate text-sm sm:text-base font-medium text-white">
-                        {CONTACT_INFO.linkedin}
+                        {CONTACT_INFO.phone}
                       </span>
                     </div>
                   </div>
                   <button
                     type="button"
-                    onClick={() => copyValue("linkedin", CONTACT_INFO.linkedin)}
+                    onClick={() => copyValue("linkedin", CONTACT_INFO.phone)}
                     className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 font-mono text-xs text-slate-300 hover:border-cyan-400/50 hover:text-cyan-200 cursor-pointer"
                   >
                     {copiedField === "linkedin" ? (
@@ -171,7 +172,7 @@ export function ContactSection() {
                   </button>
                 </motion.div>
 
-                <motion.div
+		{/* <motion.div
                   whileHover={{ x: 4 }}
                   className="contact-stagger-anim flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/35 px-4 py-3"
                 >
@@ -195,11 +196,11 @@ export function ContactSection() {
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                     FIFO READY
                   </span>
-                </motion.div>
+                </motion.div> */}
               </div>
             </div>
 
-            {/* Right Interactive Inquiry Form */}
+            {/* Right Interactive Inquiry Form * /}
             <div className="contact-stagger-anim lg:col-span-6">
               <div className="rounded-3xl border border-white/10 bg-[#080b0f]/90 p-5 sm:p-6">
                 <div className="mb-4">
@@ -307,7 +308,7 @@ export function ContactSection() {
                       type="submit"
                       whileHover={{ scale: 1.01 }}
                       whileTap={{ scale: 0.98 }}
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-amber-400 px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-slate-950 shadow-[0_0_24px_rgba(245,158,11,0.28)] transition-colors hover:bg-amber-300 cursor-pointer"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-amber-400 px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-slate-950 //shadow-[0_0_24px_rgba(245,158,11,0.28)] transition-colors hover:bg-amber-300 cursor-pointer"
                     >
                       <LuSend className="h-4 w-4" />
                       <span>Transmit Message</span>
@@ -315,7 +316,7 @@ export function ContactSection() {
                   </form>
                 )}
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
