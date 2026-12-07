@@ -5,10 +5,10 @@ import gsap from "gsap";
 import type { IconType } from "react-icons";
 
 interface SectionSvgHeaderProps {
-  code: string;
+  code?: string;
   title: string;
   subtitle?: string;
-  icon: IconType;
+  icon?: IconType | null;
   accent?: "amber" | "cyan";
 }
 
