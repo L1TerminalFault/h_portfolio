@@ -112,65 +112,64 @@ export function IntroSvgOverlay({ onComplete }: IntroSvgOverlayProps) {
 	    strokeOpacity="0"
             strokeLinejoin="miter"
           >
-
             {/* A */}
             <path
               className="block-letter"
-              d="M 760 20 H 794 L 836 140 H 803 L 794 113 H 760 L 751 140 H 718 Z M 777 54 L 767 87 H 787 Z"
+              d="M 82 20 H 116 L 158 140 H 125 L 116 113 H 82 L 73 140 H 40 Z M 99 54 L 89 87 H 109 Z"
             />
             
             {/* B */}
             <path
               className="block-letter"
-              d="M 868 20 H 952 C 972 20 982 32 982 50 C 982 64 974 73 962 77 C 977 81 986 92 986 108 C 986 128 972 140 950 140 H 868 Z M 900 44 V 68 H 942 C 949 68 953 63 953 56 C 953 49 949 44 942 44 Z M 900 90 V 116 H 944 C 952 116 956 111 956 103 C 956 95 952 90 944 90 Z"
+              d="M 190 20 H 274 C 294 20 304 32 304 50 C 304 64 296 73 284 77 C 299 81 308 92 308 108 C 308 128 294 140 272 140 H 190 Z M 222 44 V 68 H 264 C 271 68 275 63 275 56 C 275 49 271 44 264 44 Z M 222 90 V 116 H 266 C 274 116 278 111 278 103 C 278 95 274 90 266 90 Z"
             />
             
             {/* D */}
             <path
               className="block-letter"
-              d="M 1018 20 H 1082 C 1116 20 1136 44 1136 80 C 1136 116 1116 140 1082 140 H 1018 Z M 1050 46 V 114 H 1078 C 1096 114 1104 100 1104 80 C 1104 60 1096 46 1078 46 Z"
+              d="M 340 20 H 404 C 438 20 458 44 458 80 C 458 116 438 140 404 140 H 340 Z M 372 46 V 114 H 400 C 418 114 426 100 426 80 C 426 60 418 46 400 46 Z"
             />
             
             {/* U */}
             <path
               className="block-letter"
-              d="M 1168 20 H 1200 V 96 C 1200 110 1208 116 1222 116 C 1236 116 1244 110 1244 96 V 20 H 1276 V 96 C 1276 126 1255 142 1222 142 C 1189 142 1168 126 1168 96 Z"
+              d="M 490 20 H 522 V 96 C 522 110 530 116 544 116 C 558 116 566 110 566 96 V 20 H 598 V 96 C 598 126 577 142 544 142 C 511 142 490 126 490 96 Z"
             />
             
             {/* L */}
             <path
               className="block-letter"
-              d="M 1308 20 H 1340 V 114 H 1404 V 140 H 1308 Z"
+              d="M 630 20 H 662 V 114 H 726 V 140 H 630 Z"
             />
-
+            
             {/* H */}
             <path
-              className="Block-letter"
-              d="M 40 20 H 72 V 66 H 116 V 20 H 148 V 140 H 116 V 92 H 72 V 140 H 40 Z"
+              className="block-letter"
+              d="M 758 20 H 790 V 66 H 834 V 20 H 866 V 140 H 834 V 92 H 790 V 140 H 758 Z"
             />
-
-            {/* A (with inner counter cutout via evenodd) */}
+            
+            {/* A */}
             <path
               className="block-letter"
-              d="M 222 20 H 256 L 298 140 H 265 L 256 113 H 222 L 213 140 H 180 Z M 239 54 L 229 87 H 249 Z"
+              d="M 940 20 H 974 L 1016 140 H 983 L 974 113 H 940 L 931 140 H 898 Z M 957 54 L 947 87 H 967 Z"
             />
-
+            
             {/* F */}
             <path
               className="block-letter"
-              d="M 330 20 H 426 V 46 H 362 V 68 H 416 V 94 H 362 V 140 H 330 Z"
+              d="M 1048 20 H 1144 V 46 H 1080 V 68 H 1134 V 94 H 1080 V 140 H 1048 Z"
             />
-
+            
             {/* I */}
             <path
               className="block-letter"
-              d="M 458 20 H 542 V 46 H 516 V 114 H 542 V 140 H 458 V 114 H 484 V 46 H 458 Z"
+              d="M 1176 20 H 1260 V 46 H 1234 V 114 H 1260 V 140 H 1176 V 114 H 1202 V 46 H 1176 Z"
             />
-
+            
             {/* Z */}
             <path
               className="block-letter"
-              d="M 574 20 H 686 V 45 L 616 114 H 686 V 140 H 574 V 115 L 644 46 H 574 Z"
+              d="M 1292 20 H 1404 V 45 L 1334 114 H 1404 V 140 H 1292 V 115 L 1362 46 H 1292 Z"
             />
           </g>
         </svg>
