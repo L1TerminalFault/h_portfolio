@@ -9,6 +9,7 @@ import { ProjectsSection } from "./ProjectsSection";
 import { ExperienceSection } from "./ExperienceSection";
 import { SkillsSection } from "./SkillsSection";
 import { ContactSection } from "./ContactSection";
+import { WorkSection } from "./WorkSection";
 
 export function PortfolioClient() {
   const [introKey, setIntroKey] = useState(0);
@@ -111,6 +112,17 @@ export function PortfolioClient() {
               <ContactSection />
             </motion.div>
           )}
+	  {activeSection === "work" && (
+            <motion.div
+              key="section-work"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              transition={{ duration: 0.3 }}
+	    >
+              <WorkSection />
+	    </motion.div>
+	  )}
         </AnimatePresence>
       </main>
     </div>
