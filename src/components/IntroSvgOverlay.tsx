@@ -8,7 +8,7 @@ interface IntroSvgOverlayProps {
 }
 
 const DEPARTMENT_TEXT = "MINING ENGINEERING";
-const DURATION = 3;
+const DURATION = 2;
 
 export function IntroSvgOverlay({ onComplete }: IntroSvgOverlayProps) {
   const overlayRef = useRef<HTMLDivElement | null>(null);
@@ -100,7 +100,7 @@ export function IntroSvgOverlay({ onComplete }: IntroSvgOverlayProps) {
         {/* Thick Outlined Block Letters: H A F I Z */}
         <svg
           ref={svgRef}
-          viewBox="0 0 740 160"
+          viewBox="0 0 1444 160"
           className="w-full h-auto"
         >
           <g
@@ -112,9 +112,40 @@ export function IntroSvgOverlay({ onComplete }: IntroSvgOverlayProps) {
 	    strokeOpacity="0"
             strokeLinejoin="miter"
           >
-            {/* H */}
+
+            {/* A */}
             <path
               className="block-letter"
+              d="M 760 20 H 794 L 836 140 H 803 L 794 113 H 760 L 751 140 H 718 Z M 777 54 L 767 87 H 787 Z"
+            />
+            
+            {/* B */}
+            <path
+              className="block-letter"
+              d="M 868 20 H 952 C 972 20 982 32 982 50 C 982 64 974 73 962 77 C 977 81 986 92 986 108 C 986 128 972 140 950 140 H 868 Z M 900 44 V 68 H 942 C 949 68 953 63 953 56 C 953 49 949 44 942 44 Z M 900 90 V 116 H 944 C 952 116 956 111 956 103 C 956 95 952 90 944 90 Z"
+            />
+            
+            {/* D */}
+            <path
+              className="block-letter"
+              d="M 1018 20 H 1082 C 1116 20 1136 44 1136 80 C 1136 116 1116 140 1082 140 H 1018 Z M 1050 46 V 114 H 1078 C 1096 114 1104 100 1104 80 C 1104 60 1096 46 1078 46 Z"
+            />
+            
+            {/* U */}
+            <path
+              className="block-letter"
+              d="M 1168 20 H 1200 V 96 C 1200 110 1208 116 1222 116 C 1236 116 1244 110 1244 96 V 20 H 1276 V 96 C 1276 126 1255 142 1222 142 C 1189 142 1168 126 1168 96 Z"
+            />
+            
+            {/* L */}
+            <path
+              className="block-letter"
+              d="M 1308 20 H 1340 V 114 H 1404 V 140 H 1308 Z"
+            />
+
+            {/* H */}
+            <path
+              className="Block-letter"
               d="M 40 20 H 72 V 66 H 116 V 20 H 148 V 140 H 116 V 92 H 72 V 140 H 40 Z"
             />
 
