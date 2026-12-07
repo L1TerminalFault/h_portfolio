@@ -23,10 +23,10 @@ export interface SkillCategory {
 }
 
 export const HERO_PROFILE = {
-  name: "Hafiz",
+  name: "Abdulhafiz Nesru",
   roleTitle: "Mining Engineering Student",
-  headlineTag: "Hafiz | Mining Engineering Student",
-  bio: "I am a final-year Mining Engineering student at [University Name] specializing in mine design, rock mechanics, and sustainable resource extraction. Through hands-on coursework and field training, I have developed practical skills in [Software, e.g., AutoCAD, Surpac, Datamine, or Whittle] and geotechnical analysis. I am passionate about improving operational safety and optimizing mineral recovery, and I am currently seeking [internship / graduate engineer] opportunities starting [Month, Year].",
+  headlineTag: "Abdulhafiz | Mining Engineering Student",
+  bio: "I am a Mining Engineering student with a strong interest in mine design, rock mechanics, mineral resource evaluation, and sustainable mining practices. Through academic coursework, practical laboratory activities, and field experiences, I have developed foundational knowledge of mining operations, geological investigations, and geotechnical engineering. I have gained practical exposure to mining software and technical tools, including GEOVIA Surpac, as well as experience in understanding mineral deposits, mine planning, and rock engineering principles. I am passionate about applying engineering knowledge to real-world mining challenges, improving mine safety, enhancing operational efficiency, and promoting responsible resource extraction. This e-portfolio presents my academic progress, technical skills, practical experiences, and professional development throughout my Mining Engineering education.",
   quickTags: [
     { label: "Institution", value: "[University Name]" },
     { label: "Focus", value: "Mine Design & Rock Mechanics" },
@@ -194,8 +194,9 @@ export const CONTACT_INFO = {
   heading: "Let’s Connect",
   message:
     "I am actively looking for [2027 Graduate Mining Engineer roles / Summer Internships] in surface or underground operations. Feel free to reach out to discuss my projects or request full technical reports.",
-  email: "[email@example.com]",
+  email: "nesruaman17@gmail.com",
   linkedin: "[linkedin.com]",
+  phone: "+251 911419951",
   location: "[City, Country]",
   locationNote: "Open to relocation / FIFO",
 };
