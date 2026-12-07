@@ -102,7 +102,7 @@ export function Navbar({
                   />
                 )}
                 <Icon className="relative z-10 h-3.5 w-3.5 shrink-0" />
-                <span className="relative z-10 hidden sm:inline">{item.label}</span>
+                <span className="relative z-10 hidden sm:inline text-nowrap">{item.label}</span>
               </motion.button>
             );
           })}
