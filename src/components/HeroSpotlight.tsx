@@ -153,7 +153,13 @@ export function HeroSpotlight({
 
           {/* SVG Stroke-Draw Name: H A F I Z */}
           <div className="space-y-1.5">
-            <h1 className="font-bold text-3xl uppercase">{HERO_PROFILE.name}</h1>
+j           <SectionSvgHeader
+              code="02 // Site Operations Log"
+              title={HERO_PROFILE.name}
+              subtitle="Hands-on mine planning, drill-and-blast shift inspections, grade control sampling, and production reconciliation."
+              icon={LuBriefcase}
+              accent="cyan"
+            />
 
             {/* Staggered Role Title */}
             <p className="font-mono text-xs sm:text-sm uppercase tracking-[0.24em] text-cyan-300 flex flex-wrap gap-x-2 [perspective:500px]">
