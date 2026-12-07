@@ -184,7 +184,7 @@ export function HeroSpotlight({
             </p>
           </div>
 
-          {/* Compact Telemetry Cards */}
+          {/* Compact Telemetry Cards * /}
           <div className="grid grid-cols-2 gap-2.5">
             {HERO_PROFILE.quickTags.map((tag) => (
               <div
@@ -203,7 +203,7 @@ export function HeroSpotlight({
 
           {/* Interactive Navigation CTAs */}
           <div className="flex flex-wrap items-center gap-3 pt-1">
-            <button
+	  {/* <button
               type="button"
               onClick={() => onNavigate("projects")}
               className="hero-cta-item pointer-events-auto inline-flex items-center gap-2 rounded-2xl bg-amber-400 px-5 py-3 text-xs sm:text-sm font-mono font-semibold uppercase tracking-wider text-slate-950 //shadow-[0_0_28px_rgba(245,158,11,0.35)] transition-colors hover:bg-amber-300 cursor-pointer"
@@ -211,7 +211,7 @@ export function HeroSpotlight({
               <LuLayers className="h-4 w-4" />
               <span>Work Samples</span>
               <LuArrowRight className="h-4 w-4" />
-            </button>
+            </button> */}
 
             <button
               type="button"
