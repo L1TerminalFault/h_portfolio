@@ -258,11 +258,11 @@ export function ProjectsSection() {
             return (
               <motion.article
                 key={project.id}
-                whileHover={{ y: -6 }}
+                // whileHover={{ y: -6 }}
                 transition={{ type: "spring", stiffness: 320, damping: 24 }}
                 className="project-card-anim group relative flex flex-col rounded-3xl border border-white/10 bg-[#0d1218]/92 p-5 transition-colors hover:border-amber-400/45"
               >
-                <div className="flex items-center justify-between gap-2 mb-3">
+                <div className="hidden //flex items-center justify-between gap-2 mb-3">
                   <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300">
                     {project.code}
                   </span>
