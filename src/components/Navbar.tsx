@@ -11,7 +11,7 @@ import {
   LuRotateCcw,
 } from "react-icons/lu";
 
-export type SectionId = "spotlight" | "projects" | "experience" | "skills" | "contact";
+export type SectionId = "spotlight" | "projects" | "experience" | "skills" | "contact" | "work";
 
 interface NavbarProps {
   activeSection: SectionId;
@@ -26,9 +26,10 @@ export const NAV_SECTIONS: {
   icon: typeof LuCrosshair;
 }[] = [
   { id: "spotlight", code: "00", label: "Spotlight", icon: LuCrosshair },
-  { id: "projects", code: "01", label: "Projects", icon: LuLayers },
-  { id: "experience", code: "02", label: "Field Log", icon: LuBriefcase },
-  { id: "skills", code: "03", label: "Skills", icon: LuCpu },
+  { id: "work", code: "01", label: "Work", icon: LuLayers },
+  //{ id: "projects", code: "01", label: "Projects", icon: LuLayers },
+  //{ id: "experience", code: "02", label: "Field Log", icon: LuBriefcase },
+  //{ id: "skills", code: "03", label: "Skills", icon: LuCpu },
   { id: "contact", code: "04", label: "Connect", icon: LuMail },
 ];
 
@@ -53,7 +54,7 @@ export function Navbar({
             <LuPickaxe className="h-3.5 w-3.5" />
           </span>
           <span className="font-display text-xs font-bold tracking-widest text-white">
-            HAFIZ
+            ABDULHAFIZ NESRU
           </span>
 	  {/* <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300/90">
             // MINING ENG.
