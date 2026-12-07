@@ -64,16 +64,16 @@ export function SkillsSection() {
         delay: 0.18,
         ease: "power3.out",
       });
-      gsap.from(".skills-card-anim", {
-        y: 30,
-        opacity: 0,
-        scale: 0.96,
-        duration: 0.6,
-        stagger: 0.1,
-        delay: 0.25,
-        ease: "power3.out",
-        clearProps: "transform",
-      });
+      // gsap.from(".skills-card-anim", {
+      //   y: 30,
+      //   opacity: 0,
+      //   scale: 0.96,
+      //   duration: 0.6,
+      //   stagger: 0.1,
+      //   delay: 0.25,
+      //   ease: "power3.out",
+      //   clearProps: "transform",
+      // });
     }, sectionRef);
 
     return () => ctx.revert();
@@ -99,7 +99,7 @@ export function SkillsSection() {
           accent="amber"
         />
 
-        {/* Category Filter Tabs */}
+        {/* Category Filter Tabs * /}
         <div className="skills-tab-anim mb-6 inline-flex flex-wrap items-center gap-1.5 rounded-2xl border border-white/10 bg-[#0c1016] p-1.5">
           <button
             type="button"
@@ -144,7 +144,7 @@ export function SkillsSection() {
               </button>
             );
           })}
-        </div>
+        </div> */}
 
         {/* Category Cards Grid */}
         <motion.div
@@ -167,7 +167,7 @@ export function SkillsSection() {
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.96, y: -12 }}
                   transition={{ duration: 0.28 }}
-                  className={`skills-card-anim rounded-3xl border border-white/10 bg-[#0d1218]/92 p-5 sm:p-6 transition-colors ${style.border}`}
+                  className={`skills-card-anim rounded-3xl border border-white/10 bg-[#0d1218]/92 p-5 sm:p-6 transition-colors //${style.border}`}
                 >
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="flex items-start gap-3">
@@ -203,17 +203,17 @@ export function SkillsSection() {
                         initial={{ opacity: 0, x: -8 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: 0.04 * idx }}
-                        whileHover={{ scale: 1.02, x: 3 }}
-                        className="flex items-center justify-between gap-2 rounded-2xl border border-white/8 bg-[#080b0f]/85 px-3 py-2 transition-colors hover:border-white/20"
+                        //whileHover={{ scale: 1.02, x: 3 }}
+                        className="flex items-center justify-between gap-2 rounded-2xl border border-white/8 bg-[#080b0f]/85 px-3 py-2 transition-colors //hover:border-white/20"
                       >
                         <div className="flex items-center gap-2 min-w-0">
-                          <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${style.dot}`} />
+                          <span className={`hidden h-1.5 w-1.5 shrink-0 rounded-full ${style.dot}`} />
                           <span className="text-xs sm:text-sm font-medium text-slate-100 truncate">
                             {item.name}
                           </span>
                         </div>
                         <span
-                          className={`shrink-0 rounded-lg border px-2 py-0.5 font-mono text-[9px] ${style.badge}`}
+                          className={`hidden shrink-0 rounded-lg border px-2 py-0.5 font-mono text-[9px] ${style.badge}`}
                         >
                           {item.tag}
                         </span>
