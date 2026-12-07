@@ -102,7 +102,7 @@ export const PROJECTS: ProjectItem[] = [
 ];
 
 export const FIELD_EXPERIENCE = {
-  company: "[Company or Mine Site Name]",
+  company: "", //"[Company or Mine Site Name]",
   role: "[Mining Engineering Intern / Student Trainee]",
   dates: "[Dates]",
   summary:
