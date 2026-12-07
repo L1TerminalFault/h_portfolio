@@ -77,13 +77,6 @@ export function SectionSvgHeader({
       className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8"
     >
       <div className="space-y-2.5">
-        <div
-          className={`sec-header-sub inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.22em] ${accentColor}`}
-        >
-          <Icon className="h-4 w-4" />
-          <span>{code}</span>
-        </div>
-
         <div className="relative">
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white flex flex-wrap gap-x-3 gap-y-1 [perspective:600px]">
             {words.map((word, idx) => (
