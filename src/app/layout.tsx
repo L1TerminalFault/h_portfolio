@@ -20,9 +20,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hafiz | Mining Engineering Student",
+  title: "Abdulhafiz | Mining Engineering Student",
   description:
-    "Portfolio of Hafiz — Final-year Mining Engineering student specializing in mine design, rock mechanics, drill & blast optimization, and sustainable resource extraction.",
+    "Portfolio of Abdulhafiz",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
