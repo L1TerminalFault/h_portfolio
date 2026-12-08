@@ -34,8 +34,8 @@ export function WorkSection() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionSvgHeader
           code="02 // Site Operations Log"
-          title="Field Experience & Works"
-          subtitle="Weekly log of field assignments, lab work, and engineering projects."
+          title="Weekly Log"
+          subtitle="Weekly log of engineering projects."
           icon={LuBriefcase}
           accent="cyan"
         />
