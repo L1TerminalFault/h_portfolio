@@ -194,7 +194,7 @@ export const CONTACT_INFO = {
   heading: "Let’s Connect",
   message:
     "I am actively looking for [2027 Graduate Mining Engineer roles / Summer Internships] in surface or underground operations. Feel free to reach out to discuss my projects or request full technical reports.",
-  email: "nesruaman17@gmail.com",
+  email: "abdulhafiznesru71@gmail.com",
   linkedin: "[linkedin.com]",
   phone: "+251 911419951",
   location: "[City, Country]",
